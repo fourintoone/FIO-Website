@@ -1,0 +1,1291 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description"
+    content="FIO (Four Into One) — An ultra-premium AI ecosystem platform unifying Security Intelligence, Academic Management, and Telecom Cost Planning into one seamless solution." />
+  <meta name="keywords"
+    content="FIO, AI platform, Guardian AI, Tanzy, Academic Intelligence, AutoTrace AI, FTTP Cost Intelligence, Telecom AI, Unified AI, Enterprise AI" />
+  <meta property="og:title" content="FIO — Four Into One | Unified AI Ecosystem Platform" />
+  <meta property="og:description"
+    content="One unified AI platform. Multi-domain intelligence. Powering the next generation of security, education, and infrastructure." />
+  <title>FIO — Four Into One | AI Ecosystem Platform</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link rel="stylesheet" href="style.css" />
+
+  <!-- Favicon SVG inline -->
+  <link rel="icon"
+    href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><defs><linearGradient id='g' x1='0' y1='0' x2='1' y2='1'><stop offset='0' stop-color='%234f6ef7'/><stop offset='1' stop-color='%238b5cf6'/></linearGradient></defs><rect width='100' height='100' rx='22' fill='url(%23g)'/><text y='.9em' font-size='60' x='50' text-anchor='middle' font-family='system-ui' font-weight='900' fill='white'>F</text></svg>" />
+</head>
+
+<body>
+
+  <!-- ============================================================
+       PAGE LOADER
+       ============================================================ -->
+  <div id="page-loader" role="status" aria-label="Loading FIO">
+    <div class="loader-logo" aria-hidden="true">
+      <span class="loader-letter" style="animation-delay:0s">F</span>
+      <span class="loader-letter" style="animation-delay:0.08s">I</span>
+      <span class="loader-letter" style="animation-delay:0.16s">O</span>
+    </div>
+    <div class="loader-sub">Four Into One &nbsp;&bull;&nbsp; AI Ecosystem</div>
+    <div class="loader-bar-wrap">
+      <div class="loader-bar-fill"></div>
+    </div>
+  </div>
+
+  <!-- Scroll Progress Bar -->
+  <div id="scroll-progress" aria-hidden="true"></div>
+
+  <!-- ============================================================
+       NAVBAR
+       ============================================================ -->
+  <nav id="navbar" role="navigation" aria-label="Main navigation">
+    <div class="container">
+      <div class="nav-inner">
+
+        <!-- Logo -->
+        <div class="nav-logo" data-page="home" aria-label="FIO Home">
+          <img src="Logo.jpeg" alt="FIO Logo" class="logo-icon-img" />
+          <div class="logo-text">
+            <span class="name">FOUR INTO ONE</span>
+            <span class="tagline">AI Ecosystem Platform</span>
+          </div>
+        </div>
+
+        <!-- Desktop Nav Links -->
+        <ul class="nav-links" role="menubar">
+          <li><span class="nav-link active" data-page="home" role="menuitem" tabindex="0">Home</span></li>
+          <li><span class="nav-link" data-page="products" role="menuitem" tabindex="0">Products</span></li>
+          <li><span class="nav-link" data-page="services" role="menuitem" tabindex="0">Services</span></li>
+          <li><span class="nav-link" data-page="about" role="menuitem" tabindex="0">About</span></li>
+          <li><span class="nav-link" data-page="contact" role="menuitem" tabindex="0">Contact</span></li>
+        </ul>
+
+        <button class="nav-cta" data-page="contact" aria-label="Get started with FIO">Get Started</button>
+
+        <!-- Hamburger -->
+        <button class="hamburger" id="hamburger" aria-label="Toggle mobile menu" aria-expanded="false">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Mobile Menu -->
+  <div class="mobile-menu" id="mobile-menu" role="dialog" aria-modal="true" aria-label="Mobile navigation">
+    <span class="mobile-nav-link" data-page="home">Home</span>
+    <span class="mobile-nav-link" data-page="products">Products</span>
+    <span class="mobile-nav-link" data-page="services">Services</span>
+    <span class="mobile-nav-link" data-page="about">About</span>
+    <span class="mobile-nav-link" data-page="contact">Contact</span>
+  </div>
+
+  <!-- ============================================================
+       HOME / MAIN PAGE
+       ============================================================ -->
+  <main id="home-page">
+
+    <!-- ── HERO ───────────────────────────────────────────────── -->
+    <section id="hero" aria-labelledby="hero-heading">
+
+      <!-- Background layers -->
+      <div class="hero-bg" aria-hidden="true">
+        <canvas id="hero-canvas"></canvas>
+        <div class="hero-grid"></div>
+        <div class="orb orb-1"></div>
+        <div class="orb orb-2"></div>
+        <div class="orb orb-3"></div>
+        <div class="hero-spotlight" id="hero-spotlight"></div>
+      </div>
+
+      <div class="container">
+        <div class="hero-layout">
+
+          <!-- ── LEFT: TEXT CONTENT ── -->
+          <div class="hero-content" id="hero-content">
+
+            <!-- Badge -->
+            <div class="hero-badge" aria-label="Status: Now Live">
+              <span class="badge-dot"></span>
+              <span class="badge-text">Now Live — AI Ecosystem Platform</span>
+              <span class="badge-arrow">→</span>
+            </div>
+
+            <!-- Headline -->
+            <h1 class="hero-title" id="hero-heading">
+              <span class="hero-title-line line-1">One Platform.</span>
+              <span class="hero-title-line line-2">
+                <span class="line-shine">Infinite</span> Intelligence.
+              </span>
+              <span class="hero-title-line line-3">Zero Compromise.</span>
+            </h1>
+
+            <!-- Description -->
+            <p class="hero-description">
+              Security. Automation. Academic Intelligence. Telecom Intelligence. <br>
+              <strong>FIO unifies multi-domain intelligence into a single, world-class ecosystem.</strong>
+            </p>
+            <p class="hero-trust-signal">
+              Built for real-world AI systems across security, education, and infrastructure.
+            </p>
+
+            <!-- CTA Buttons -->
+            <div class="hero-ctas">
+              <button class="btn btn-hero-primary" id="hero-cta-primary" aria-label="Get started with FIO">
+                <span class="btn-inner">
+                  <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg>
+                  Get Started
+                </span>
+                <span class="btn-glow"></span>
+              </button>
+              <button class="btn btn-hero-secondary" id="hero-cta-secondary" aria-label="Explore FIO products">
+                <span>Explore Products</span>
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="9 18 15 12 9 6"/></svg>
+              </button>
+            </div>
+
+            <!-- Stats Strip -->
+            <div class="hero-stats">
+              <div class="stat-item">
+                <div class="stat-value"><span data-count="3" data-suffix="+">3+</span></div>
+                <div class="stat-label">AI Products</div>
+              </div>
+              <div class="stat-divider" aria-hidden="true"></div>
+              <div class="stat-item">
+                <div class="stat-value"><span data-count="99.9" data-suffix="%">99.9%</span></div>
+                <div class="stat-label">Uptime SLA</div>
+              </div>
+              <div class="stat-divider" aria-hidden="true"></div>
+              <div class="stat-item">
+                <div class="stat-value"><span data-count="4" data-suffix="x">4x</span></div>
+                <div class="stat-label">Faster Deploy</div>
+              </div>
+              <div class="stat-divider" aria-hidden="true"></div>
+              <div class="stat-item">
+                <div class="stat-value"><span data-count="24" data-suffix="/7">24/7</span></div>
+                <div class="stat-label">Support</div>
+              </div>
+            </div>
+
+          </div><!-- /hero-content -->
+
+          <!-- ── RIGHT: FLOATING PRODUCT CARDS ── -->
+          <div class="hero-visual" aria-hidden="true" id="hero-visual">
+
+            <!-- Central glow behind cards -->
+            <div class="vis-glow-center"></div>
+
+            <!-- Card 1: Guardian AI -->
+            <div class="hero-pcard pcard-1" id="pcard-1">
+              <div class="pcard-header">
+                <div class="pcard-icon pcard-icon--blue">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="#4f6ef7" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
+                </div>
+                <div class="pcard-title-wrap">
+                  <div class="pcard-name">Guardian AI</div>
+                  <div class="pcard-cat">Security Platform</div>
+                </div>
+                <div class="pcard-live">
+                  <span class="pcard-dot"></span>Live
+                </div>
+              </div>
+              <div class="pcard-metrics">
+                <div class="pcard-metric">
+                  <span class="pm-label">Threats Blocked</span>
+                  <span class="pm-value pm-blue">12,847</span>
+                </div>
+                <div class="pcard-metric">
+                  <span class="pm-label">Cameras Online</span>
+                  <span class="pm-value pm-blue">99.2%</span>
+                </div>
+              </div>
+              <div class="pcard-bar-wrap">
+                <div class="pcard-bar pcard-bar--blue" style="--w:92%"></div>
+              </div>
+            </div>
+
+            <!-- Card 2: Tanzy -->
+            <div class="hero-pcard pcard-2" id="pcard-2">
+              <div class="pcard-header">
+                <div class="pcard-icon pcard-icon--purple">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="#8b5cf6" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2"/></svg>
+                </div>
+                <div class="pcard-title-wrap">
+                  <div class="pcard-name">Tanzy</div>
+                  <div class="pcard-cat">Academic Intelligence</div>
+                </div>
+                <div class="pcard-live">
+                  <span class="pcard-dot pcard-dot--purple"></span>Live
+                </div>
+              </div>
+              <div class="pcard-metrics">
+                <div class="pcard-metric">
+                  <span class="pm-label">Students Monitored</span>
+                  <span class="pm-value pm-purple">12,500+</span>
+                </div>
+                <div class="pcard-metric">
+                  <span class="pm-label">Avg. Honors Score</span>
+                  <span class="pm-value pm-purple">88%</span>
+                </div>
+              </div>
+              <div class="pcard-bar-wrap">
+                <div class="pcard-bar pcard-bar--purple" style="--w:84%"></div>
+              </div>
+            </div>
+
+            <!-- Card 3: AutoTrace AI -->
+            <div class="hero-pcard pcard-3" id="pcard-3">
+              <div class="pcard-header">
+                <div class="pcard-icon pcard-icon--cyan">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="#06b6d4" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><line x1="2" y1="12" x2="22" y2="12"/><path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"/></svg>
+                </div>
+                <div class="pcard-title-wrap">
+                  <div class="pcard-name">AutoTrace AI</div>
+                  <div class="pcard-cat">FTTP Intelligence</div>
+                </div>
+                <div class="pcard-live">
+                  <span class="pcard-dot pcard-dot--cyan"></span>Live
+                </div>
+              </div>
+              <div class="pcard-metrics">
+                <div class="pcard-metric">
+                  <span class="pm-label">Cost Accuracy</span>
+                  <span class="pm-value pm-cyan">98.7%</span>
+                </div>
+                <div class="pcard-metric">
+                  <span class="pm-label">Plans Generated</span>
+                  <span class="pm-value pm-cyan">1,209</span>
+                </div>
+              </div>
+              <div class="pcard-bar-wrap">
+                <div class="pcard-bar pcard-bar--cyan" style="--w:98%"></div>
+              </div>
+            </div>
+
+          </div><!-- /hero-visual -->
+
+        </div><!-- /hero-layout -->
+      </div><!-- /container -->
+
+    </section>
+    
+    <!-- ── ECOSYSTEM ─────────────────────────────────────────── -->
+    <section id="ecosystem" class="ecosystem-section" aria-labelledby="eco-heading">
+      <div class="container ecosystem-container">
+        <div class="reveal" style="text-align:center;">
+          <div class="section-tag">Unified Platform</div>
+          <h2 class="section-title" id="eco-heading">The FIO <span>Ecosystem</span></h2>
+          <p class="section-subtitle" style="margin:0 auto;">Three intelligent systems. One unified platform. <br> Seamlessly connecting security, education, and infrastructure.</p>
+        </div>
+
+        <div class="ecosystem-grid reveal-stagger">
+          <div class="eco-card">
+            <div class="eco-icon">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
+            </div>
+            <h3 class="eco-title">Guardian AI</h3>
+            <p class="eco-desc">Security Intelligence for real-time threat detection and behavioral analytics.</p>
+          </div>
+          <div class="eco-card">
+            <div class="eco-icon">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2"/></svg>
+            </div>
+            <h3 class="eco-title">Tanzy</h3>
+            <p class="eco-desc">Academic Intelligence automating evaluation and student performance tracking.</p>
+          </div>
+          <div class="eco-card">
+            <div class="eco-icon">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><line x1="2" y1="12" x2="22" y2="12"/><path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"/></svg>
+            </div>
+            <h3 class="eco-title">AutoTrace AI</h3>
+            <p class="eco-desc">Telecom Intelligence for precision fiber network planning and cost modeling.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ── PRODUCTS ───────────────────────────────────────────── -->
+    <section id="products-home" aria-labelledby="products-heading">
+      <div id="products" class="container">
+        <div class="reveal" style="text-align:center;">
+          <div class="section-tag">Our Products</div>
+          <h2 class="section-title" id="products-heading">Intelligent Systems <span>Built for Scale</span></h2>
+          <p class="section-subtitle" style="margin:0 auto 60px;">Three purpose‑built AI products that work
+            independently or as a unified ecosystem — your choice.</p>
+        </div>
+
+        <div class="products-grid reveal-stagger">
+
+          <!-- Guardian AI -->
+          <article class="product-card glass-card">
+            <span class="product-number">01</span>
+            <div class="product-img-wrap">
+              <img src="assets/guardian-ai.png" alt="Guardian AI — AI surveillance dashboard" loading="lazy" />
+            </div>
+            <div class="product-icon-wrap g">
+              <svg viewBox="0 0 24 24" fill="none" stroke="#4f6ef7" stroke-width="2" stroke-linecap="round"
+                stroke-linejoin="round">
+                <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z" />
+              </svg>
+            </div>
+            <span class="product-tag g">Security</span>
+            <h3 class="product-name">AI-Powered Security Intelligence</h3>
+            <p class="product-desc">
+              Guardian AI delivers real-time threat detection, advanced facial recognition, and behavioral analytics
+              to secure enterprise infrastructure with zero-latency response.
+            </p>
+            <div class="product-metrics-row">
+              <div class="metric-box">
+                <span class="m-val" data-count="12000" data-suffix="+">12,000+</span>
+                <span class="m-lbl">Threats Detected</span>
+              </div>
+              <div class="metric-box">
+                <span class="m-val" data-count="98.7" data-suffix="%">98.7%</span>
+                <span class="m-lbl">Accuracy</span>
+              </div>
+              <div class="metric-box">
+                <span class="m-val" data-count="2" data-prefix="< " data-suffix="s">&lt; 2s</span>
+                <span class="m-lbl">Response Time</span>
+              </div>
+            </div>
+            <ul class="product-features">
+              <li class="product-feature">Real-time threat detection</li>
+              <li class="product-feature">Facial recognition &amp; emotion analysis</li>
+              <li class="product-feature">Multi-camera orchestration</li>
+              <li class="product-feature">Instant alert system</li>
+            </ul>
+            <span class="product-link" data-page="products">
+              Learn More
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                stroke-linejoin="round">
+                <line x1="5" y1="12" x2="19" y2="12" />
+                <polyline points="12 5 19 12 12 19" />
+              </svg>
+            </span>
+          </article>
+
+          <!-- Tanzy -->
+          <article class="product-card glass-card">
+            <span class="product-number">02</span>
+            <div class="product-img-wrap">
+              <img src="assets/tanzy.png" alt="Tanzy — automation workflow platform" loading="lazy" />
+            </div>
+            <div class="product-icon-wrap t">
+              <svg viewBox="0 0 24 24" fill="none" stroke="#8b5cf6" stroke-width="2" stroke-linecap="round"
+                stroke-linejoin="round">
+                <polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2" />
+              </svg>
+            </div>
+            <span class="product-tag t">Academic</span>
+            <div class="honors-badge">Honors Score™ System</div>
+            <h3 class="product-name">Academic Intelligence, Reimagined</h3>
+            <p class="product-desc">
+              A world-class academic management platform streamlining digital evaluations, assignments, and student monitoring.
+              Designed for institutions, built to scale.
+            </p>
+            <div class="product-metrics-row">
+              <div class="metric-box">
+                <span class="m-val" data-count="12847">12,847</span>
+                <span class="m-lbl">Students Tracked</span>
+              </div>
+              <div class="metric-box">
+                <span class="m-val" data-count="58000" data-suffix="+">58K+</span>
+                <span class="m-lbl">Assignments Evaluated</span>
+              </div>
+              <div class="metric-box">
+                <span class="m-val" data-count="91.4" data-suffix="%">91.4%</span>
+                <span class="m-lbl">Avg Honors Score</span>
+              </div>
+            </div>
+            <ul class="product-features">
+              <li class="product-feature">Digital evaluation engine</li>
+              <li class="product-feature">Honors Score system</li>
+              <li class="product-feature">Performance analytics</li>
+              <li class="product-feature">Assignment workflows</li>
+            </ul>
+            <span class="product-link" data-page="products">
+              Learn More
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                stroke-linejoin="round">
+                <line x1="5" y1="12" x2="19" y2="12" />
+                <polyline points="12 5 19 12 12 19" />
+              </svg>
+            </span>
+          </article>
+
+          <!-- AutoTrace AI -->
+          <article class="product-card glass-card">
+            <span class="product-number">03</span>
+            <div class="product-img-wrap">
+              <img src="assets/autotrace.png" alt="AutoTrace AI — FTTP fiber network planning dashboard"
+                loading="lazy" />
+            </div>
+            <div class="product-icon-wrap at">
+              <svg viewBox="0 0 24 24" fill="none" stroke="#06b6d4" stroke-width="2" stroke-linecap="round"
+                stroke-linejoin="round">
+                <circle cx="12" cy="12" r="10" />
+                <line x1="2" y1="12" x2="22" y2="12" />
+                <path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z" />
+              </svg>
+            </div>
+            <span class="product-tag at">Telecom</span>
+            <h3 class="product-name">FTTP Cost Intelligence Platform</h3>
+            <p class="product-desc">
+              Precision fiber network planning powered by geospatial AI. Optimize routes, estimate costs with pinpoint
+              accuracy, and reduce network planning time by up to 60%.
+            </p>
+            <div class="product-metrics-row">
+              <div class="metric-box">
+                <span class="m-val" data-count="2300" data-suffix="+">2,300+</span>
+                <span class="m-lbl">Networks Planned</span>
+              </div>
+              <div class="metric-box">
+                <span class="m-val" data-count="95" data-suffix="%+">95%+</span>
+                <span class="m-lbl">Cost Accuracy</span>
+              </div>
+              <div class="metric-box">
+                <span class="m-val" data-count="60" data-suffix="%">60%</span>
+                <span class="m-lbl">Time Saved</span>
+              </div>
+            </div>
+            <ul class="product-features">
+              <li class="product-feature">AI-driven cost estimation</li>
+              <li class="product-feature">GIS route optimization</li>
+              <li class="product-feature">Budget &amp; resource planning</li>
+              <li class="product-feature">Deployment simulation</li>
+            </ul>
+            <span class="product-link" data-page="products">
+              Learn More
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                stroke-linejoin="round">
+                <line x1="5" y1="12" x2="19" y2="12" />
+                <polyline points="12 5 19 12 12 19" />
+              </svg>
+            </span>
+          </article>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ── SERVICES ───────────────────────────────────────────── -->
+    <section id="services" aria-labelledby="services-heading">
+      <div class="container">
+        <div class="reveal" style="text-align:center;">
+          <div class="section-tag">What We Do</div>
+          <h2 class="section-title" id="services-heading">Services That <span>Power Your AI</span></h2>
+          <p class="section-subtitle" style="margin:0 auto 60px;">End‑to‑end AI lifecycle support — from implementation
+            to production and beyond.</p>
+        </div>
+
+        <div class="services-grid reveal-stagger">
+
+          <div class="service-card glass-card">
+            <div class="service-icon">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                stroke-linejoin="round">
+                <circle cx="12" cy="12" r="3" />
+                <path d="M19.07 4.93a10 10 0 0 1 0 14.14" />
+                <path d="M4.93 4.93a10 10 0 0 0 0 14.14" />
+              </svg>
+            </div>
+            <h3 class="service-title">AI Implementation</h3>
+            <p class="service-desc">We embed intelligent systems directly into your existing infrastructure with minimal
+              disruption, ensuring seamless adoption of our AI products across your teams.</p>
+          </div>
+
+          <div class="service-card glass-card">
+            <div class="service-icon">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                stroke-linejoin="round">
+                <rect x="2" y="7" width="20" height="14" rx="2" ry="2" />
+                <path d="M16 21V5a2 2 0 0 0-2-2h-4a2 2 0 0 0-2 2v16" />
+              </svg>
+            </div>
+            <h3 class="service-title">System Integration</h3>
+            <p class="service-desc">Connect FIO's AI products with your existing software stack — ERPs, CRMs, databases,
+              and APIs — creating a unified data flow across your organization.</p>
+          </div>
+
+          <div class="service-card glass-card">
+            <div class="service-icon">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                stroke-linejoin="round">
+                <polyline points="22 12 18 12 15 21 9 3 6 12 2 12" />
+              </svg>
+            </div>
+            <h3 class="service-title">Deployment</h3>
+            <p class="service-desc">Rapid, production-ready deployment of AI systems — cloud, on-premise, or hybrid. We
+              handle the infrastructure so you can focus on outcomes.</p>
+          </div>
+
+          <div class="service-card glass-card">
+            <div class="service-icon">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                stroke-linejoin="round">
+                <path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2" />
+                <circle cx="9" cy="7" r="4" />
+                <path d="M23 21v-2a4 4 0 0 0-3-3.87" />
+                <path d="M16 3.13a4 4 0 0 1 0 7.75" />
+              </svg>
+            </div>
+            <h3 class="service-title">Dedicated Support</h3>
+            <p class="service-desc">24/7 expert support, proactive monitoring, and continuous model updates — ensuring
+              your AI systems stay performant, secure, and ahead of the curve.</p>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ── WHY FIO ─────────────────────────────────────────────── -->
+    <section id="why-fio" aria-labelledby="why-heading">
+      <div class="container">
+        <div class="why-layout">
+
+          <!-- Visual -->
+          <div class="why-visual reveal">
+            <div class="why-sphere">
+              <div class="orbit orbit-1">
+                <div class="orbit-node"></div>
+              </div>
+              <div class="orbit orbit-2">
+                <div class="orbit-node"></div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Content -->
+          <div class="reveal">
+            <div class="section-tag">Why FIO</div>
+            <h2 class="section-title" id="why-heading">The Unified AI <span>Advantage</span></h2>
+            <p class="section-subtitle" style="margin-bottom: 0;">
+              Managing disparate AI tools creates complexity and costs. FIO brings them together under one intelligent
+              roof — so you move faster, spend smarter, and scale without limits.
+            </p>
+
+            <div class="why-pillars">
+              <div class="pillar">
+                <div class="pillar-icon">🔗</div>
+                <div class="pillar-body">
+                  <div class="pillar-title">Unified AI Ecosystem</div>
+                  <div class="pillar-desc">Guardian, Tanzy, and AutoTrace share context and data, creating intelligence that individual tools cannot match.</div>
+                </div>
+              </div>
+              <div class="pillar">
+                <div class="pillar-icon">🎯</div>
+                <div class="pillar-body">
+                  <div class="pillar-title">Multi-Domain Intelligence</div>
+                  <div class="pillar-desc">From infrastructure planning to academic evaluations, FIO is built for complex, multi-sector operations.</div>
+                </div>
+              </div>
+              <div class="pillar">
+                <div class="pillar-icon">⚡</div>
+                <div class="pillar-body">
+                  <div class="pillar-title">Scalable Architecture</div>
+                  <div class="pillar-desc">Built for enterprise scale, our modular platform grows with your organization without re-architecting.</div>
+                </div>
+              </div>
+              <div class="pillar">
+                <div class="pillar-icon">🛡️</div>
+                <div class="pillar-body">
+                  <div class="pillar-title">Real-World Ready</div>
+                  <div class="pillar-desc">Not just research; FIO is battle-tested in security, education, and infrastructure deployment globally.</div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ── HOW IT WORKS ───────────────────────────────────────── -->
+    <section id="how-it-works" aria-labelledby="how-heading">
+      <div class="container">
+        <div class="reveal" style="text-align:center;">
+          <div class="section-tag">Process</div>
+          <h2 class="section-title" id="how-heading">From Discovery to <span>Deployment</span></h2>
+          <p class="section-subtitle" style="margin:0 auto 60px;">A streamlined, four-step journey that gets AI working
+            for your business — fast.</p>
+        </div>
+
+        <div class="steps-container reveal-stagger">
+
+          <div class="step-card glass-card">
+            <div class="step-number">01</div>
+            <h3 class="step-title">Discover</h3>
+            <p class="step-desc">We analyze your operations, identify automation opportunities, and recommend the right
+              FIO products for your goals.</p>
+          </div>
+
+          <div class="step-card glass-card">
+            <div class="step-number">02</div>
+            <h3 class="step-title">Design</h3>
+            <p class="step-desc">Our engineers craft a tailored integration architecture that fits your existing stack
+              and future growth plans.</p>
+          </div>
+
+          <div class="step-card glass-card">
+            <div class="step-number">03</div>
+            <h3 class="step-title">Deploy</h3>
+            <p class="step-desc">We deploy, test, and validate the AI systems in your environment — ensuring
+              zero-downtime and full data security.</p>
+          </div>
+
+          <div class="step-card glass-card">
+            <div class="step-number">04</div>
+            <h3 class="step-title">Optimize</h3>
+            <p class="step-desc">Continuous monitoring, model retraining, and performance tuning keep your AI systems
+              sharp and improving over time.</p>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ── CTA BAND ───────────────────────────────────────────── -->
+    <section id="cta-band" aria-labelledby="cta-heading">
+      <div class="container">
+        <div class="cta-box">
+          <div class="cta-content">
+            <h2 class="cta-title" id="cta-heading">Ready to Unify Your AI?</h2>
+            <p class="cta-subtitle">Join forward-thinking enterprises already powered by FIO.</p>
+          </div>
+          <div class="cta-actions">
+            <button class="btn-white" data-page="contact">Book a Demo</button>
+            <button class="btn-outline-white" data-page="products">View Products</button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ── FOOTER ─────────────────────────────────────────────── -->
+    <footer id="footer" role="contentinfo">
+      <div class="container">
+        <div class="footer-grid">
+
+          <!-- Brand -->
+          <div class="footer-brand">
+            <div class="nav-logo" style="cursor:default;">
+              <img src="Logo.jpeg" alt="FIO Logo" class="logo-icon-img" />
+              <div class="logo-text">
+                <span class="name">FOUR INTO ONE</span>
+                <span class="tagline">AI Ecosystem Platform</span>
+              </div>
+            </div>
+            <p>One unified AI platform powering the next generation of intelligent enterprises. Security, automation,
+              and telecom intelligence — all in one.</p>
+            <div class="social-links">
+              <!-- LinkedIn -->
+              <a class="social-link" href="https://linkedin.com/company/fourintoone" aria-label="LinkedIn" rel="noopener">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor">
+                  <path d="M16 8a6 6 0 016 6v7h-4v-7a2 2 0 00-2-2 2 2 0 00-2 2v7h-4v-7a6 6 0 016-6zM2 9h4v12H2z" />
+                  <circle cx="4" cy="4" r="2" />
+                </svg>
+              </a>
+              <!-- Gmail -->
+              <a class="social-link" href="mailto:admin.fourintoone@gmail.com" aria-label="Gmail" rel="noopener">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor">
+                  <path d="M20 4H4c-1.1 0-1.99.9-1.99 2L2 18c0 1.1.9 2 2 2h16c1.1 0 2-.9 2-2V6c0-1.1-.9-2-2-2zm0 4l-8 5-8-5V6l8 5 8-5v2z" />
+                </svg>
+              </a>
+              <!-- GitHub -->
+              <a class="social-link" href="https://github.com/fourintoone" aria-label="GitHub" rel="noopener">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor">
+                  <path
+                    d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22" />
+                </svg>
+              </a>
+            </div>
+          </div>
+
+          <!-- Products -->
+          <div class="footer-col">
+            <h4>Products</h4>
+            <ul>
+              <li data-page="products">Guardian AI</li>
+              <li data-page="products">Tanzy</li>
+              <li data-page="products">AutoTrace AI</li>
+            </ul>
+          </div>
+
+          <!-- Services -->
+          <div class="footer-col">
+            <h4>Services</h4>
+            <ul>
+              <li data-page="services">AI Implementation</li>
+              <li data-page="services">System Integration</li>
+              <li data-page="services">Deployment</li>
+              <li data-page="services">Support</li>
+            </ul>
+          </div>
+
+          <!-- Company -->
+          <div class="footer-col">
+            <h4>Company</h4>
+            <ul>
+              <li data-page="about">About FIO</li>
+              <li data-page="contact">Contact Us</li>
+              <li>Careers</li>
+              <li>Blog</li>
+            </ul>
+          </div>
+
+        </div>
+
+        <div class="footer-bottom">
+          <p>© <span id="footer-year">2024</span> Four Into One (FIO). All rights reserved.</p>
+          <div class="footer-legal">
+            <a href="#">Privacy Policy</a>
+            <a href="#">Terms of Service</a>
+            <a href="#">Cookie Policy</a>
+          </div>
+        </div>
+      </div>
+    </footer>
+
+  </main><!-- end #home-page -->
+
+
+  <!-- ============================================================
+       PAGE: PRODUCTS
+       ============================================================ -->
+  <div id="page-products" class="page-overlay" role="main" aria-label="Products page">
+    <nav aria-label="Products page navigation"
+      style="position:sticky;top:0;z-index:100;background:rgba(5,5,16,0.92);backdrop-filter:blur(20px);border-bottom:1px solid rgba(255,255,255,0.07);padding:16px 0;">
+      <div class="container">
+        <div class="nav-inner">
+          <div class="nav-logo" data-page="home" style="cursor:pointer;">
+            <img src="Logo.jpeg" alt="FIO Logo" class="logo-icon-img" />
+            <div class="logo-text">
+              <span class="name">FOUR INTO ONE</span>
+              <span class="tagline">AI Ecosystem Platform</span>
+            </div>
+          </div>
+          <div style="display:flex;gap:8px;align-items:center;">
+            <span class="nav-link" data-page="services">Services</span>
+            <span class="nav-link" data-page="about">About</span>
+            <span class="nav-link" data-page="contact">Contact</span>
+            <button class="overlay-close btn btn-ghost" style="padding:8px 20px;font-size:0.85rem;">← Back Home</button>
+          </div>
+        </div>
+      </div>
+    </nav>
+
+    <div class="page-hero">
+      <div class="orb orb-1" style="opacity:0.2;"></div>
+      <div class="container">
+        <div class="section-tag">Our Products</div>
+        <h1 class="section-title">Intelligent AI <span>Products</span></h1>
+        <p class="section-subtitle" style="margin:0 auto;">Three purpose-built solutions, each a category leader —
+          together, an unstoppable ecosystem.</p>
+      </div>
+    </div>
+
+    <div class="page-content">
+      <div class="container">
+        <div class="prod-detail-grid">
+
+          <!-- Guardian AI -->
+          <div class="prod-detail-card glass-card">
+            <div class="prod-left">
+              <div class="pdc-icon" style="background:rgba(79,110,247,0.15);border:1px solid rgba(79,110,247,0.3);">
+                <svg viewBox="0 0 24 24" fill="none" stroke="#4f6ef7" stroke-width="2" stroke-linecap="round"
+                  stroke-linejoin="round">
+                  <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z" />
+                </svg>
+              </div>
+              <div class="pdc-name">Guardian AI</div>
+              <div class="pdc-cat">AI Security Platform</div>
+            </div>
+            <div class="prod-right">
+              <h3>Enterprise-Grade AI Surveillance</h3>
+              <p>Guardian AI is a next-generation surveillance and security platform that harnesses computer vision,
+                deep learning, and behavioral analytics to keep your premises secure in real time. It integrates facial
+                recognition (powered by ArcFace), object detection (YOLOv8), and emotion analysis (DeepFace) into a
+                unified monitoring dashboard.</p>
+              <h3>Key Capabilities</h3>
+              <div class="feature-tags">
+                <span class="feature-tag">ArcFace Recognition</span>
+                <span class="feature-tag">YOLOv8 Detection</span>
+                <span class="feature-tag">Emotion Analysis</span>
+                <span class="feature-tag">Multi-Camera Feed</span>
+                <span class="feature-tag">Live Alerts</span>
+                <span class="feature-tag">Behavioral Analytics</span>
+                <span class="feature-tag">Encrypted Storage</span>
+                <span class="feature-tag">RBAC Access Control</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- Tanzy -->
+          <div class="prod-detail-card glass-card">
+            <div class="prod-left">
+              <div class="pdc-icon" style="background:rgba(139,92,246,0.15);border:1px solid rgba(139,92,246,0.3);position:relative;">
+                <svg viewBox="0 0 24 24" fill="none" stroke="#8b5cf6" stroke-width="2" stroke-linecap="round"
+                  stroke-linejoin="round">
+                  <polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2" />
+                </svg>
+                <div class="pdc-glow"></div>
+              </div>
+              <div class="pdc-name">Tanzy</div>
+              <div class="pdc-cat">Academic Intelligence</div>
+            </div>
+            <div class="prod-right">
+              <div class="exclusive-badge">Honors Score System</div>
+              <h3>Academic Intelligence, Reimagined</h3>
+              <p>Tanzy is academic management powerhouse — a platform designed to automate assignment workflows,
+                handle digital evaluations, and provide real-time performance insights for faculty and students alike.</p>
+              <h3>Key Capabilities</h3>
+              <div class="feature-tags">
+                <span class="feature-tag">Assignment Management</span>
+                <span class="feature-tag">Digital Evaluation</span>
+                <span class="feature-tag">Honors Score</span>
+                <span class="feature-tag">Performance Analytics</span>
+                <span class="feature-tag">Role-Based Access</span>
+                <span class="feature-tag">Deadline Tracking</span>
+                <span class="feature-tag">Faculty Insights</span>
+                <span class="feature-tag">Student Monitoring</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- AutoTrace AI -->
+          <div class="prod-detail-card glass-card">
+            <div class="prod-left">
+              <div class="pdc-icon" style="background:rgba(6,182,212,0.15);border:1px solid rgba(6,182,212,0.3);">
+                <svg viewBox="0 0 24 24" fill="none" stroke="#06b6d4" stroke-width="2" stroke-linecap="round"
+                  stroke-linejoin="round">
+                  <circle cx="12" cy="12" r="10" />
+                  <line x1="2" y1="12" x2="22" y2="12" />
+                  <path
+                    d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z" />
+                </svg>
+              </div>
+              <div class="pdc-name">AutoTrace AI</div>
+              <div class="pdc-cat">FTTP Cost Intelligence</div>
+            </div>
+            <div class="prod-right">
+              <h3>Fiber Network Planning Reimagined</h3>
+              <p>AutoTrace AI is purpose-built for telecoms — it uses AI-driven geospatial analysis and cost modeling to
+                estimate, plan, and optimize FTTP (Fiber To The Premises) deployments. It cuts planning time from weeks
+                to hours and helps teams make data-driven decisions on every meter of fiber laid.</p>
+              <h3>Key Capabilities</h3>
+              <div class="feature-tags">
+                <span class="feature-tag">AI Cost Estimation</span>
+                <span class="feature-tag">GIS Route Mapping</span>
+                <span class="feature-tag">Budget Forecasting</span>
+                <span class="feature-tag">Terrain Analysis</span>
+                <span class="feature-tag">Deployment Simulation</span>
+                <span class="feature-tag">Report Generation</span>
+                <span class="feature-tag">Multi-Region Planning</span>
+                <span class="feature-tag">ROI Modeling</span>
+              </div>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </div>
+  </div>
+
+
+  <!-- ============================================================
+       PAGE: SERVICES
+       ============================================================ -->
+  <div id="page-services" class="page-overlay" role="main" aria-label="Services page">
+    <nav
+      style="position:sticky;top:0;z-index:100;background:rgba(5,5,16,0.92);backdrop-filter:blur(20px);border-bottom:1px solid rgba(255,255,255,0.07);padding:16px 0;">
+      <div class="container">
+        <div class="nav-inner">
+          <div class="nav-logo" data-page="home" style="cursor:pointer;">
+            <img src="Logo.jpeg" alt="FIO Logo" class="logo-icon-img" />
+            <div class="logo-text">
+              <span class="name">FOUR INTO ONE</span>
+              <span class="tagline">AI Ecosystem Platform</span>
+            </div>
+          </div>
+          <div style="display:flex;gap:8px;align-items:center;">
+            <span class="nav-link" data-page="products">Products</span>
+            <span class="nav-link" data-page="about">About</span>
+            <span class="nav-link" data-page="contact">Contact</span>
+            <button class="overlay-close btn btn-ghost" style="padding:8px 20px;font-size:0.85rem;">← Back Home</button>
+          </div>
+        </div>
+      </div>
+    </nav>
+
+    <div class="page-hero">
+      <div class="orb orb-2" style="opacity:0.2;right:10%;top:10%;"></div>
+      <div class="container">
+        <div class="section-tag">Services</div>
+        <h1 class="section-title">Expert AI <span>Services</span></h1>
+        <p class="section-subtitle" style="margin:0 auto;">We don't just sell software — we partner with you through
+          every phase of your AI journey.</p>
+      </div>
+    </div>
+
+    <div class="page-content">
+      <div class="container">
+        <div class="services-page-grid">
+
+          <div class="svc-page-card glass-card">
+            <div class="svc-n">01 — Implementation</div>
+            <h3>AI Implementation</h3>
+            <p>Our AI engineers embed Guardian AI, Tanzy, or AutoTrace AI directly into your business operations —
+              ensuring academic excellence, high-end security, or precision network intelligence.</p>
+            <ul class="svc-list">
+              <li>Discovery workshops &amp; requirements mapping</li>
+              <li>Model configuration &amp; fine-tuning</li>
+              <li>User training &amp; onboarding</li>
+              <li>Go-live support &amp; validation</li>
+            </ul>
+          </div>
+
+          <div class="svc-page-card glass-card">
+            <div class="svc-n">02 — Integration</div>
+            <h3>System Integration</h3>
+            <p>We bridge FIO products with your current technology stack — ERP, CRM, legacy databases, or custom APIs —
+              creating seamless data pipelines that make your AI investments multiply in value.</p>
+            <ul class="svc-list">
+              <li>API &amp; webhook development</li>
+              <li>ETL pipeline design</li>
+              <li>Third-party connector library</li>
+              <li>Data schema harmonization</li>
+            </ul>
+          </div>
+
+          <div class="svc-page-card glass-card">
+            <div class="svc-n">03 — Deployment</div>
+            <h3>Deployment Engineering</h3>
+            <p>Zero-downtime, production-grade deployments on cloud, on-premise, or hybrid infrastructure. Our DevOps
+              team handles everything from containerization to auto-scaling and disaster recovery.</p>
+            <ul class="svc-list">
+              <li>Cloud (AWS, GCP, Azure) deployments</li>
+              <li>On-premise &amp; air-gapped setups</li>
+              <li>Docker / Kubernetes orchestration</li>
+              <li>CI/CD pipeline automation</li>
+            </ul>
+          </div>
+
+          <div class="svc-page-card glass-card">
+            <div class="svc-n">04 — Support</div>
+            <h3>Dedicated Support</h3>
+            <p>Round-the-clock expert support with guaranteed SLAs. We proactively monitor your deployments, push model
+              updates, and continuously optimize for peak performance.</p>
+            <ul class="svc-list">
+              <li>24/7 monitoring &amp; incident response</li>
+              <li>Quarterly model retraining</li>
+              <li>Priority bug fixes &amp; patches</li>
+              <li>Dedicated customer success manager</li>
+            </ul>
+          </div>
+
+        </div>
+
+        <!-- Process repeat on services page -->
+        <div style="margin-top:40px;text-align:center;">
+          <h2 class="section-title">Our Engagement <span>Model</span></h2>
+          <p style="color:var(--text-secondary);max-width:560px;margin:0 auto 48px;font-size:0.95rem;line-height:1.7;">
+            Flexible engagement options tailored to your organization's size and AI maturity level.</p>
+        </div>
+        <div style="display:grid;grid-template-columns:repeat(3,1fr);gap:20px;">
+          <div class="glass-card" style="padding:32px;text-align:center;">
+            <div style="font-size:2rem;margin-bottom:16px;">🚀</div>
+            <h3 style="font-family:'Space Grotesk',sans-serif;font-size:1.15rem;font-weight:700;margin-bottom:12px;">
+              Starter</h3>
+            <p style="font-size:0.87rem;color:var(--text-secondary);line-height:1.6;">Pilot single product, basic
+              integration, standard support. Ideal for evaluating FIO capabilities.</p>
+          </div>
+          <div class="glass-card"
+            style="padding:32px;text-align:center;border-color:rgba(79,110,247,0.4);background:rgba(79,110,247,0.06);">
+            <div style="font-size:2rem;margin-bottom:16px;">⚡</div>
+            <h3 style="font-family:'Space Grotesk',sans-serif;font-size:1.15rem;font-weight:700;margin-bottom:12px;">
+              Professional</h3>
+            <p style="font-size:0.87rem;color:var(--text-secondary);line-height:1.6;">Multi-product integration, full
+              system orchestration, priority support. Best for growing teams.</p>
+          </div>
+          <div class="glass-card" style="padding:32px;text-align:center;">
+            <div style="font-size:2rem;margin-bottom:16px;">🏢</div>
+            <h3 style="font-family:'Space Grotesk',sans-serif;font-size:1.15rem;font-weight:700;margin-bottom:12px;">
+              Enterprise</h3>
+            <p style="font-size:0.87rem;color:var(--text-secondary);line-height:1.6;">Custom AI development, dedicated
+              team, SLA-backed 24/7 support. Built for enterprise scale.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+
+  <!-- ============================================================
+       PAGE: ABOUT
+       ============================================================ -->
+  <div id="page-about" class="page-overlay" role="main" aria-label="About page">
+    <nav
+      style="position:sticky;top:0;z-index:100;background:rgba(5,5,16,0.92);backdrop-filter:blur(20px);border-bottom:1px solid rgba(255,255,255,0.07);padding:16px 0;">
+      <div class="container">
+        <div class="nav-inner">
+          <div class="nav-logo" data-page="home" style="cursor:pointer;">
+            <img src="Logo.jpeg" alt="FIO Logo" class="logo-icon-img" />
+            <div class="logo-text">
+              <span class="name">FOUR INTO ONE</span>
+              <span class="tagline">AI Ecosystem Platform</span>
+            </div>
+          </div>
+          <div style="display:flex;gap:8px;align-items:center;">
+            <span class="nav-link" data-page="products">Products</span>
+            <span class="nav-link" data-page="services">Services</span>
+            <span class="nav-link" data-page="contact">Contact</span>
+            <button class="overlay-close btn btn-ghost" style="padding:8px 20px;font-size:0.85rem;">← Back Home</button>
+          </div>
+        </div>
+      </div>
+    </nav>
+
+    <div class="page-hero">
+      <div class="orb orb-3" style="opacity:0.2;"></div>
+      <div class="container">
+        <div class="section-tag">About Us</div>
+        <h1 class="section-title">The Team Behind <span>FIO</span></h1>
+        <p class="section-subtitle" style="margin:0 auto;">We are a multidisciplinary team of AI engineers, product
+          designers, and domain experts united by one mission — to make enterprise AI simple, powerful, and accessible.
+        </p>
+      </div>
+    </div>
+
+    <div class="page-content">
+      <div class="container">
+
+        <!-- Story -->
+        <div class="about-story">
+          <div>
+            <div class="section-tag">Our Story</div>
+            <h2 class="section-title" style="font-size:1.8rem;">Born from a <span>Big Idea</span></h2>
+          </div>
+          <div>
+            <p>FIO was founded on a simple but powerful observation: enterprises were deploying AI tools in silos — one
+              for security, another for automation, another for planning — creating fragmented data, duplicated costs,
+              and integration headaches.</p>
+            <p>We built FIO to solve that. <strong style="color:var(--text-primary);">FOUR INTO ONE</strong> isn't just
+              a name — it's a philosophy. We believe intelligence is most powerful when unified, and that AI should
+              amplify human capability, not complicate it.</p>
+            <p>Today, FIO's platform powers Guardian AI, Tanzy, and AutoTrace AI — each a best-in-class solution in its
+              domain, and together, an ecosystem that's greater than the sum of its parts.</p>
+          </div>
+        </div>
+
+        <!-- Values -->
+        <div style="text-align:center;margin-bottom:48px;">
+          <div class="section-tag">Our Values</div>
+          <h2 class="section-title">What Drives <span>Us Forward</span></h2>
+        </div>
+        <div class="values-grid">
+          <div class="value-card glass-card">
+            <div class="value-icon">🔬</div>
+            <div class="value-title">Innovation First</div>
+            <div class="value-desc">We push technical boundaries relentlessly — every product is built with the latest
+              AI research at its core.</div>
+          </div>
+          <div class="value-card glass-card">
+            <div class="value-icon">🤝</div>
+            <div class="value-title">Client Partnership</div>
+            <div class="value-desc">We win when our clients win. Long-term relationships, not transactions, define how
+              we work.</div>
+          </div>
+          <div class="value-card glass-card">
+            <div class="value-icon">🔒</div>
+            <div class="value-title">Trust &amp; Security</div>
+            <div class="value-desc">Security is not a feature — it's the foundation. Every system we build meets
+              enterprise compliance standards.</div>
+          </div>
+          <div class="value-card glass-card">
+            <div class="value-icon">⚡</div>
+            <div class="value-title">Speed &amp; Precision</div>
+            <div class="value-desc">Fast without being reckless. We ship quickly but never at the expense of quality or
+              reliability.</div>
+          </div>
+          <div class="value-card glass-card">
+            <div class="value-icon">🌍</div>
+            <div class="value-title">Inclusive Design</div>
+            <div class="value-desc">AI should be accessible. We build tools that empower teams regardless of their
+              technical expertise level.</div>
+          </div>
+          <div class="value-card glass-card">
+            <div class="value-icon">📊</div>
+            <div class="value-title">Data Integrity</div>
+            <div class="value-desc">Our models are only as good as the data they learn from. We maintain the highest
+              standards of data governance.</div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </div>
+
+
+  <!-- ============================================================
+       PAGE: CONTACT
+       ============================================================ -->
+  <div id="page-contact" class="page-overlay" role="main" aria-label="Contact page">
+    <nav
+      style="position:sticky;top:0;z-index:100;background:rgba(5,5,16,0.92);backdrop-filter:blur(20px);border-bottom:1px solid rgba(255,255,255,0.07);padding:16px 0;">
+      <div class="container">
+        <div class="nav-inner">
+          <div class="nav-logo" data-page="home" style="cursor:pointer;">
+            <img src="Logo.jpeg" alt="FIO Logo" class="logo-icon-img" />
+            <div class="logo-text">
+              <span class="name">FOUR INTO ONE</span>
+              <span class="tagline">AI Ecosystem Platform</span>
+            </div>
+          </div>
+          <div style="display:flex;gap:8px;align-items:center;">
+            <span class="nav-link" data-page="products">Products</span>
+            <span class="nav-link" data-page="services">Services</span>
+            <span class="nav-link" data-page="about">About</span>
+            <button class="overlay-close btn btn-ghost" style="padding:8px 20px;font-size:0.85rem;">← Back Home</button>
+          </div>
+        </div>
+      </div>
+    </nav>
+
+    <div class="page-hero">
+      <div class="orb orb-1" style="opacity:0.2;"></div>
+      <div class="container">
+        <div class="section-tag">Partner With Us</div>
+        <h1 class="section-title">Let’s Build <span>Intelligent Systems</span> Together</h1>
+        <p class="section-subtitle" style="margin:0 auto;">Whether you are securing a facility, managing a university, or planning a network, the future is unified.</p>
+      </div>
+    </div>
+
+    <div class="page-content">
+      <div class="container">
+        <div class="contact-layout">
+
+          <!-- Info -->
+          <div>
+            <h3>Contact Information</h3>
+            <p>Our team typically responds within 2 business hours. For urgent matters, use the phone or live chat
+              option.</p>
+
+            <div class="contact-items">
+              <div class="contact-item">
+                <div class="ci-icon">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                    stroke-linejoin="round">
+                    <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z" />
+                    <polyline points="22,6 12,13 2,6" />
+                  </svg>
+                </div>
+                <div>
+                  <div class="ci-label">Email</div>
+                  <div class="ci-value">admin.fourintoone@gmail.com</div>
+                </div>
+              </div>
+              <div class="contact-item">
+                <div class="ci-icon">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                    stroke-linejoin="round">
+                    <path
+                      d="M22 16.92v3a2 2 0 01-2.18 2 19.79 19.79 0 01-8.63-3.07A19.5 19.5 0 013.07 10.8a19.79 19.79 0 01-3.07-8.67A2 2 0 012 0h3a2 2 0 012 1.72 12.84 12.84 0 00.7 2.81 2 2 0 01-.45 2.11L6.09 7.91a16 16 0 006 6l1.27-1.27a2 2 0 012.11-.45 12.84 12.84 0 002.81.7A2 2 0 0122 16.92z" />
+                  </svg>
+                </div>
+                <div>
+                  <div class="ci-label">Phone</div>
+                  <div class="ci-value">+91 8072 677 544</div>
+                </div>
+              </div>
+              <div class="contact-item">
+                <div class="ci-icon">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                    stroke-linejoin="round">
+                    <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0118 0z" />
+                    <circle cx="12" cy="10" r="3" />
+                  </svg>
+                </div>
+                <div>
+                  <div class="ci-label">Headquarters</div>
+                  <div class="ci-value">Chennai, Tamil Nadu, India</div>
+                </div>
+              </div>
+              <div class="contact-item">
+                <div class="ci-icon">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                    stroke-linejoin="round">
+                    <circle cx="12" cy="12" r="10" />
+                    <polyline points="12 6 12 12 16 14" />
+                  </svg>
+                </div>
+                <div>
+                  <div class="ci-label">Response Time</div>
+                  <div class="ci-value">Within 2 business hours</div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Form -->
+          <form class="contact-form glass-card" id="contact-form" style="padding:40px;" novalidate>
+            <div class="form-row">
+              <div class="form-group">
+                <label for="cf-first">First Name</label>
+                <input type="text" id="cf-first" name="first_name" placeholder="John" required
+                  autocomplete="given-name" />
+              </div>
+              <div class="form-group">
+                <label for="cf-last">Last Name</label>
+                <input type="text" id="cf-last" name="last_name" placeholder="Doe" required
+                  autocomplete="family-name" />
+              </div>
+            </div>
+            <div class="form-group">
+              <label for="cf-email">Business Email</label>
+              <input type="email" id="cf-email" name="email" placeholder="john@company.com" required
+                autocomplete="email" />
+            </div>
+            <div class="form-group">
+              <label for="cf-company">Company</label>
+              <input type="text" id="cf-company" name="company" placeholder="Acme Corp" autocomplete="organization" />
+            </div>
+            <div class="form-group">
+              <label for="cf-product">Product Interest</label>
+              <select id="cf-product" name="product">
+                <option value="">Select a product…</option>
+                <option value="guardian">Guardian AI — Security Platform</option>
+                <option value="tanzy">Tanzy — Academic Intelligence</option>
+                <option value="autotrace">AutoTrace AI — FTTP Intelligence</option>
+                <option value="all">Full FIO Ecosystem</option>
+                <option value="services">Services Only</option>
+              </select>
+            </div>
+            <div class="form-group">
+              <label for="cf-message">Message</label>
+              <textarea id="cf-message" name="message" rows="5"
+                placeholder="Tell us about your project, goals, or any questions you have…" required></textarea>
+            </div>
+            <button type="submit" class="btn btn-primary" style="width:100%;justify-content:center;padding:16px;">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                stroke-linecap="round" stroke-linejoin="round">
+                <line x1="22" y1="2" x2="11" y2="13" />
+                <polygon points="22 2 15 22 11 13 2 9 22 2" />
+              </svg>
+              Send Message
+            </button>
+          </form>
+
+        </div>
+      </div>
+    </div>
+  </div>
+
+
+  <script src="script.js"></script>
+</body>
+
+</html>
